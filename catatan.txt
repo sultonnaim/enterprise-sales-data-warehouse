@@ -1,0 +1,72 @@
+Enterprise Sales Data Warehouse
+
+Tema:
+Membangun Data Warehouse untuk perusahaan retail yang memiliki data penjualan dari berbagai cabang.
+Ini adalah tipe project yang sangat umum di perusahaan seperti Astra, Unilever, Pertamina Retail, Indomaret, Alfamart, hingga perusahaan distribusi.
+
+Studi Kasus
+Bayangkan Anda adalah Data Engineer di sebuah perusahaan retail.
+Setiap hari Anda menerima data dari beberapa divisi:
+
+Sales
+Customer
+Product
+Store
+Employee
+
+Masalahnya:
+
+format berbeda-beda
+banyak data kosong
+ada data duplikat
+nama kolom tidak konsisten
+kode produk tidak sama
+format tanggal berbeda
+
+Tugas Anda adalah membangun pipeline agar data siap digunakan oleh tim Business Intelligence.
+
+1. Setup Environment          ✅
+2. Data Understanding          🔄
+3. Data Modeling (ERD)
+4. Data Warehouse Design (Star Schema)
+5. SQL Database Design
+6. ETL Development
+7. Data Validation
+8. Dashboard
+9. Documentation
+
+
+jalanin program 
+docker ps
+docker compose up -d
+python -m jupyter lab
+
+
+urutan memahami Data
+1. orders = pd.read_csv("../data/raw/olist_orders_dataset.csv")
+orders.head()
+2.orders.info()/INFO UMUM
+3.orders.describe(include="all")/STATISTIK DASAR
+4.orders.isnull().sum()/MISSING VELUE
+5.customers.duplicated().sum()/DUPLIKAT
+6.print(f"Rows    : {customers.shape[0]}")
+print(f"Columns : {customers.shape[1]}")/ JUMLAH DATA 
+7.customers.columns/NAMA KOLOM
+
+Cara saya membaca dataset
+A. Struktur
+Berapa tabel?
+Berapa baris?
+Berapa kolom?
+B. Data Quality
+Missing value?
+Duplicate?
+Invalid value?
+C. Business Meaning
+Kolom ini artinya apa?
+Digunakan untuk apa?
+D. Relationship
+Bisa join ke tabel mana?
+E. Data Warehouse
+Fact?
+Dimension?
